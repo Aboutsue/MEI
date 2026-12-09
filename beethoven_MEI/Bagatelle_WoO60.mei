@@ -1,0 +1,1333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead xml:id="mged1sy">
+      <fileDesc xml:id="f1f2nibh">
+         <titleStmt xml:id="tjy5w0a">
+            <title>Bagatelle</title>
+            <respStmt>
+               <persName role="composer">L.v.Beethoven </persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt xml:id="p1a1bl80">
+            <date isodate="2026-12-04" type="encoding-date">2026-12-04</date>
+            <availability>
+               <distributor>Copyright © 2026 by </distributor>
+            </availability>
+         </pubStmt>
+      </fileDesc>
+      <encodingDesc xml:id="eb0iyei">
+         <appInfo xml:id="av7li9q">
+            <application xml:id="a1fjkhn2" isodate="2026-12-09T10:19:29" version="6.4.1-fbe8f46">
+               <name xml:id="n1a79he6">Verovio</name>
+               <p xml:id="p3l2184">Transcoded from MusicXML</p>
+            </application>
+         </appInfo>
+      </encodingDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv xml:id="ioyqydl">
+            <score xml:id="j6dy80n">
+               <scoreDef xml:id="k10pgfs">
+                  <pgFoot xml:id="o172vzst">
+                     <rend xml:id="m1gvzedy" halign="center" valign="middle" fontstyle="normal" fontweight="bold">Bagatelle</rend>
+                     <rend xml:id="pdua310" halign="center" valign="middle" fontstyle="normal" fontweight="normal">WoO.60</rend>
+                     <rend xml:id="r11mqqhd" halign="right" valign="middle" fontstyle="normal" fontweight="normal">L.v.Beethoven </rend>
+                  </pgFoot>
+                  <staffGrp xml:id="t1w82jfw">
+                     <staffGrp xml:id="u1uzroam">
+                        <grpSym xml:id="v1x67r36" symbol="brace" />
+                        <staffGrp xml:id="P1" bar.thru="true">
+                           <label xml:id="w12aqlic">Piano</label>
+                           <labelAbbr xml:id="yfcyn8p">Pno.</labelAbbr>
+                           <staffDef xml:id="b1a0ggyg" n="1" lines="5" ppq="256">
+                              <clef xml:id="i1a1oylk" shape="G" color="#000000" line="2" />
+                              <keySig xml:id="je4e0pd" mode="major" sig="2f" />
+                              <meterSig xml:id="k735emd" count="3" unit="4" />
+                           </staffDef>
+                           <staffDef xml:id="l1nhgdit" n="2" lines="5" ppq="256">
+                              <clef xml:id="s19mr2gi" shape="F" color="#000000" line="4" />
+                              <keySig xml:id="t1w9x99g" mode="major" sig="2f" />
+                              <meterSig xml:id="uwseqqm" count="3" unit="4" />
+                           </staffDef>
+                        </staffGrp>
+                     </staffGrp>
+                  </staffGrp>
+               </scoreDef>
+               <section xml:id="lut39mn">
+                  <expansion plist="#id9noj1" xml:id="j12702go" />
+                  <pb xml:id="gi9ouq" />
+                  <section xml:id="id9noj1">
+                     <measure xml:id="vuwxun5" n="1">
+                        <staff xml:id="edvbuos" n="1">
+                           <layer xml:id="h57gfoq" n="1">
+                              <note xml:id="t1ppxgfh" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <beam xml:id="ah32pyq">
+                                 <note xml:id="b1wdy8u2" dots="1" dur.ppq="192" dur="8" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="d1cu4558" dur.ppq="64" dur="16" oct="5" pname="g" color="#000000" stem.dir="up" />
+                              </beam>
+                              <beam xml:id="e1gh3v3a">
+                                 <note xml:id="f1ab974i" dots="1" dur.ppq="192" dur="8" oct="5" pname="c" color="#000000" stem.dir="up" />
+                                 <note xml:id="g1cjyzq9" dur.ppq="64" dur="16" oct="5" pname="d" color="#000000" stem.dir="up" />
+                              </beam>
+                           </layer>
+                           <layer xml:id="h1kab5dc" n="2">
+                              <rest xml:id="i103vqaw" dur.ppq="256" dur="4" />
+                              <beam xml:id="j1us80lf">
+                                 <note xml:id="k6fdzun" dots="1" dur.ppq="192" dur="8" oct="4" pname="g" color="#000000" stem.dir="down" />
+                                 <note xml:id="lb1pssk" dur.ppq="64" dur="16" oct="4" pname="e" color="#000000" stem.dir="down">
+                                    <accid xml:id="m14776gw" accid="n" />
+                                 </note>
+                              </beam>
+                              <note xml:id="nwxabb7" dur.ppq="256" dur="4" oct="4" pname="f" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="flcxl97" n="2">
+                           <layer xml:id="o15ownve" n="3">
+                              <rest xml:id="pezyf51" dur.ppq="256" dur="4" />
+                              <beam xml:id="q1sdjks3">
+                                 <note xml:id="rnx43os" dots="1" dur.ppq="192" dur="8" oct="4" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="sk7g9it" dur.ppq="64" dur="16" oct="3" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                              </beam>
+                              <beam xml:id="uzoojwj">
+                                 <note xml:id="v1ug2nsz" dots="1" dur.ppq="192" dur="8" oct="3" pname="a" color="#000000" stem.dir="down" />
+                                 <note xml:id="w10qr2el" dur.ppq="64" dur="16" oct="3" pname="b" color="#000000" stem.dir="down">
+                                    <accid xml:id="x42jzb6" accid="n" />
+                                 </note>
+                              </beam>
+                           </layer>
+                        </staff>
+                        <dynam xml:id="iipfvkn" staff="1" tstamp="1" vgrp="960">
+                           <rend xml:id="jfl26v3" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">p</rend>
+                        </dynam>
+                        <dir xml:id="lficjhs" staff="1" tstamp="1" vgrp="2675">
+                           <rend xml:id="m8gkt5o" fontfam="Palatino" fontstyle="normal" fontweight="bold">Ziemlich lebhaft</rend>
+                        </dir>
+                        <tempo xml:id="o5xhzp8" staff="1" tstamp="1" mm="120" mm.unit="4">
+                           <rend xml:id="p8h5tld" glyph.auth="smufl"></rend> = 120</tempo>
+                        <slur xml:id="v7fv4o2" color="#000000" startid="#t1ppxgfh" endid="#k7tta9u" curvedir="above" />
+                        <tie xml:id="wfgh9ua" startid="#t1ppxgfh" endid="#b1wdy8u2" curvedir="above" />
+                        <dir xml:id="xmkzauv" staff="1" tstamp="2" vgrp="1010">
+                           <rend xml:id="y1uejm1p" fontfam="Palatino" fontstyle="italic" fontweight="normal">dolce</rend>
+                        </dir>
+                     </measure>
+                     <measure xml:id="y15pagpg" n="2">
+                        <staff xml:id="h1cpr8v9" n="1">
+                           <layer xml:id="jb2uq8c" n="1">
+                              <note xml:id="k7tta9u" dur.ppq="128" dur="8" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <rest xml:id="m1wwlvf0" dur.ppq="128" dur="8" />
+                              <rest xml:id="n5t3axj" dur.ppq="256" dur="4" />
+                              <rest xml:id="o1ofn5n5" dur.ppq="256" dur="4" />
+                           </layer>
+                           <layer xml:id="pblo6l2" n="2">
+                              <note xml:id="ql0b49q" dur.ppq="128" dur="8" oct="4" pname="f" color="#000000" stem.dir="down" />
+                              <space xml:id="r1t0ckpx" dur.ppq="128" dur="8" />
+                              <space xml:id="s18yuzag" dur.ppq="256" dur="4" />
+                              <space xml:id="tmwd430" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="ihbx9dq" n="2">
+                           <layer xml:id="u1mofmv3" n="3">
+                              <note xml:id="vjg68xw" dur.ppq="128" dur="8" oct="4" pname="c" color="#000000" stem.dir="down" />
+                              <rest xml:id="wlqwdd7" dur.ppq="128" dur="8" />
+                              <rest xml:id="x3in12o" dur.ppq="256" dur="4" />
+                              <rest xml:id="y4xubvb" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="z1pl2x1t" n="3">
+                        <staff xml:id="i89ovbm" n="1">
+                           <layer xml:id="ktas64u" n="1">
+                              <note xml:id="l14ldkeb" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <beam xml:id="p1hfupb0">
+                                 <note xml:id="q1nmvptq" dots="1" dur.ppq="192" dur="8" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="s15shmrt" dur.ppq="64" dur="16" oct="5" pname="f" color="#000000" stem.dir="up" />
+                              </beam>
+                              <beam xml:id="t17etmlc">
+                                 <note xml:id="utyo90f" dots="1" dur.ppq="192" dur="8" oct="5" pname="d" color="#000000" stem.dir="up" />
+                                 <note xml:id="vgksyc5" dur.ppq="64" dur="16" oct="5" pname="c" color="#000000" stem.dir="up" />
+                              </beam>
+                           </layer>
+                           <layer xml:id="wbjeguj" n="2">
+                              <rest xml:id="x61emla" dur.ppq="256" dur="4" />
+                              <beam xml:id="y1rwsrb7">
+                                 <note xml:id="z14d6hcp" dots="1" dur.ppq="192" dur="8" oct="4" pname="a" color="#000000" stem.dir="down" />
+                                 <note xml:id="aswqwgh" dur.ppq="64" dur="16" oct="5" pname="c" color="#000000" stem.dir="down" />
+                              </beam>
+                              <beam xml:id="b1sziqcv">
+                                 <note xml:id="ctir0vu" dots="1" dur.ppq="192" dur="8" oct="4" pname="f" color="#000000" stem.dir="down" />
+                                 <note xml:id="d1yezofc" dur.ppq="64" dur="16" oct="4" pname="g" color="#000000" stem.dir="down" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="j7cyw3j" n="2">
+                           <layer xml:id="eyiyd0x" n="3">
+                              <rest xml:id="f1f0j1v" dur.ppq="256" dur="4" />
+                              <beam xml:id="gi2ygth">
+                                 <note xml:id="h1jowcdy" dots="1" dur.ppq="192" dur="8" oct="4" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="i1dfxkzs" dur.ppq="64" dur="16" oct="3" pname="a" color="#000000" stem.dir="down" />
+                              </beam>
+                              <beam xml:id="jf6ep9g">
+                                 <note xml:id="k10lpfsr" dots="1" dur.ppq="192" dur="8" oct="3" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                                 <note xml:id="m18gg5km" dur.ppq="64" dur="16" oct="3" pname="e" color="#000000" stem.dir="down">
+                                    <accid xml:id="n1ou78jv" accid="n" />
+                                 </note>
+                              </beam>
+                           </layer>
+                        </staff>
+                        <slur xml:id="nkpr4wz" color="#000000" startid="#l14ldkeb" endid="#a1nvueyt" curvedir="above" />
+                        <tie xml:id="opfsrxu" startid="#l14ldkeb" endid="#q1nmvptq" curvedir="above" />
+                     </measure>
+                     <measure xml:id="o145sg7p" n="4">
+                        <staff xml:id="xq94zw1" n="1">
+                           <layer xml:id="z2dcjbf" n="1">
+                              <note xml:id="a1nvueyt" dur.ppq="256" dur="4" oct="4" pname="f" color="#000000" stem.dir="up" />
+                              <rest xml:id="bu7zdyq" dur.ppq="256" dur="4" />
+                              <rest xml:id="c1ppz04j" dur.ppq="256" dur="4" />
+                           </layer>
+                           <layer xml:id="d1dcbkw4" n="2">
+                              <space xml:id="f133xpjh" dur.ppq="128" dur="8" />
+                              <space xml:id="e11elyg6" dur.ppq="128" dur="8" />
+                              <space xml:id="g1fuvp93" dur.ppq="256" dur="4" />
+                              <space xml:id="h19ofhxb" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="ygxv4xi" n="2">
+                           <layer xml:id="i10pf07t" n="3">
+                              <note xml:id="jw3v8fb" dur.ppq="256" dur="4" oct="3" pname="f" color="#000000" stem.dir="down" />
+                              <rest xml:id="k1vbbmix" dur.ppq="256" dur="4" />
+                              <rest xml:id="l9h4o1m" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="mrmenjy" n="5">
+                        <staff xml:id="v11y8rib" n="1">
+                           <layer xml:id="x1recua7" n="1">
+                              <note xml:id="y192gydb" dur.ppq="512" dur="2" oct="4" pname="f" color="#000000" stem.dir="up" />
+                              <beam xml:id="a7zw5pi">
+                                 <note xml:id="b1ib4vhh" dots="1" dur.ppq="192" dur="8" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="dja52ph" dur.ppq="64" dur="16" oct="4" pname="f" color="#000000" stem.dir="up" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="wvluqoa" n="2">
+                           <layer xml:id="ex8l8fz" n="3">
+                              <note xml:id="f1wsr4h4" dur.ppq="512" dur="2" oct="3" pname="f" color="#000000" stem.dir="down" />
+                              <beam xml:id="gl5pjyi">
+                                 <note xml:id="hsppp8h" dots="1" dur.ppq="192" dur="8" oct="3" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                                 <note xml:id="j1bir79d" dur.ppq="64" dur="16" oct="3" pname="f" color="#000000" stem.dir="down" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <slur xml:id="z1k9uhcu" color="#000000" startid="#y192gydb" endid="#dja52ph" curvedir="below" />
+                     </measure>
+                     <measure xml:id="k16zjbjz" n="6">
+                        <staff xml:id="t19ocw1i" n="1">
+                           <layer xml:id="v1wrr2uc" n="1">
+                              <beam xml:id="w8yduhr">
+                                 <note xml:id="xa0ywrs" dur.ppq="64" dur="16" oct="4" pname="g" color="#000000" stem.dir="up">
+                                    <accid xml:id="y1kqmbm1" accid="f" />
+                                 </note>
+                                 <note xml:id="at73l6a" dur.ppq="64" dur="16" oct="4" pname="f" color="#000000" stem.dir="up" />
+                                 <note xml:id="bq58bnu" dur.ppq="64" dur="16" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="d1ie37gq" dur.ppq="64" dur="16" oct="4" pname="d" color="#000000" stem.dir="up">
+                                    <accid xml:id="ecenp9u" accid="f" />
+                                 </note>
+                              </beam>
+                              <note xml:id="fkttslv" dur.ppq="256" dur="4" oct="4" pname="c" color="#000000" stem.dir="up">
+                                 <artic xml:id="g1w6fhwg" artic="stacc" />
+                              </note>
+                              <note xml:id="hrhq5uv" dur.ppq="256" dur="4" oct="4" pname="a" color="#000000" stem.dir="up">
+                                 <accid xml:id="i1lzr5lj" accid="f" />
+                                 <artic xml:id="ja8nobj" artic="stacc" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="u1t2nvxt" n="2">
+                           <layer xml:id="kh1o4nz" n="3">
+                              <beam xml:id="lmrbgce">
+                                 <note xml:id="m1vbqkff" dur.ppq="64" dur="16" oct="3" pname="g" color="#000000" stem.dir="down">
+                                    <accid xml:id="ntles3j" accid="f" />
+                                 </note>
+                                 <note xml:id="o1akkpkx" dur.ppq="64" dur="16" oct="3" pname="f" color="#000000" stem.dir="down" />
+                                 <note xml:id="p9eexo8" dur.ppq="64" dur="16" oct="3" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                                 <note xml:id="r1pwof54" dur.ppq="64" dur="16" oct="3" pname="d" color="#000000" stem.dir="down">
+                                    <accid xml:id="s10fqs1" accid="f" />
+                                 </note>
+                              </beam>
+                              <note xml:id="tkcefsl" dur.ppq="256" dur="4" oct="3" pname="c" color="#000000" stem.dir="up">
+                                 <artic xml:id="uqec60v" artic="stacc" />
+                              </note>
+                              <note xml:id="v1nx3i0p" dur.ppq="256" dur="4" oct="3" pname="a" color="#000000" stem.dir="down">
+                                 <accid xml:id="w1b5chif" accid="f" />
+                                 <artic xml:id="xkjl7a6" artic="stacc" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <slur xml:id="z1myzm9q" color="#000000" startid="#xa0ywrs" endid="#d1ie37gq" curvedir="below" />
+                     </measure>
+                     <sb xml:id="jbnhlvq" />
+                     <measure xml:id="y1cxyp3y" n="7">
+                        <staff xml:id="hvrjx40" n="1" visible="true">
+                           <layer xml:id="kha75hv" n="1">
+                              <note xml:id="llakdnp" dur.ppq="256" dur="4" oct="4" pname="f" color="#000000" stem.dir="up">
+                                 <artic xml:id="m41thmd" artic="stacc" />
+                              </note>
+                              <chord xml:id="rx6vvyj" dur.ppq="512" dur="2" stem.dir="down">
+                                 <note xml:id="qtqzums" oct="4" pname="f" color="#000000" />
+                                 <note xml:id="s1sskn6f" oct="4" pname="a" color="#000000">
+                                    <accid xml:id="t1fywwl4" accid="f" />
+                                 </note>
+                                 <note xml:id="u1efxj41" oct="5" pname="f" color="#000000" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="i2atjvw" n="2" visible="true">
+                           <layer xml:id="vpg78dw" n="3">
+                              <note xml:id="wb23cb4" dur.ppq="256" dur="4" oct="3" pname="d" color="#000000" stem.dir="down">
+                                 <accid xml:id="xooyoul" accid="f" />
+                                 <artic xml:id="yyjc6b0" artic="stacc" />
+                              </note>
+                              <chord xml:id="ewuduw8" dur.ppq="512" dur="2" stem.dir="down">
+                                 <note xml:id="c17ev9a0" oct="3" pname="d" color="#000000" accid.ges="f" />
+                                 <note xml:id="f1iuo7pd" oct="4" pname="d" color="#000000">
+                                    <accid xml:id="g18i19sc" accid="f" />
+                                 </note>
+                              </chord>
+                           </layer>
+                        </staff>
+                        <dynam xml:id="nem827s" staff="1" tstamp="2" vgrp="910">
+                           <rend xml:id="o159w2sw" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">sf</rend>
+                        </dynam>
+                        <dynam xml:id="zb4ga0k" staff="2" tstamp="2" vgrp="860">
+                           <rend xml:id="a1qwu6du" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="normal">sf</rend>
+                        </dynam>
+                     </measure>
+                     <measure xml:id="hc25740" n="8">
+                        <staff xml:id="qggl48" n="1">
+                           <layer xml:id="s111ttzs" n="1">
+                              <rest xml:id="t1jrxpye" dur.ppq="256" dur="4" />
+                              <chord xml:id="zwcahh8" dur.ppq="512" dur="2" stem.dir="down">
+                                 <note xml:id="xh0s9h" oct="4" pname="b" color="#000000" accid.ges="f" />
+                                 <note xml:id="a1nfz8x5" oct="5" pname="b" color="#000000" accid.ges="f" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="rnbwunt" n="2">
+                           <layer xml:id="c9lpxx9" n="3">
+                              <rest xml:id="d1vi13h0" dur.ppq="256" dur="4" />
+                              <chord xml:id="gg2yj78" dur.ppq="512" dur="2" stem.dir="up">
+                                 <note xml:id="e1houpr0" oct="2" pname="g" color="#000000">
+                                    <accid xml:id="f8u2mu" accid="f" />
+                                 </note>
+                                 <note xml:id="h2m6xjo" oct="3" pname="g" color="#000000">
+                                    <accid xml:id="i18qzddm" accid="f" />
+                                 </note>
+                              </chord>
+                           </layer>
+                        </staff>
+                        <dynam xml:id="uza110p" staff="1" tstamp="2" vgrp="860">
+                           <rend xml:id="vxzncuc" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">sf</rend>
+                        </dynam>
+                     </measure>
+                     <measure xml:id="jaejxqa" n="9">
+                        <staff xml:id="s1afg2xe" n="1">
+                           <layer xml:id="u15ebdi2" n="1">
+                              <rest xml:id="v1tmtoh6" dur.ppq="256" dur="4" />
+                              <chord xml:id="b1c1qruz" dur.ppq="512" dur="2" stem.dir="down">
+                                 <note xml:id="z1s216fu" oct="5" pname="e" color="#000000" accid.ges="f" />
+                                 <note xml:id="d1vrw98e" oct="5" pname="g" color="#000000">
+                                    <accid xml:id="e112ffle" accid="f" />
+                                 </note>
+                                 <note xml:id="f3kohgz" oct="6" pname="e" color="#000000" accid.ges="f" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="tsvi2wg" n="2">
+                           <layer xml:id="hldzsto" n="3">
+                              <rest xml:id="i1o70fgv" dur.ppq="256" dur="4" />
+                              <chord xml:id="kjv8i76" dur.ppq="512" dur="2" stem.dir="up">
+                                 <note xml:id="j1p3u88k" oct="2" pname="c" color="#000000" />
+                                 <note xml:id="m1h6qzdi" oct="2" pname="a" color="#000000">
+                                    <accid xml:id="n1h8zeoj" accid="f" />
+                                 </note>
+                                 <note xml:id="o1s70e3h" oct="3" pname="c" color="#000000" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <dynam xml:id="w1o9bvlp" staff="1" tstamp="2" vgrp="860">
+                           <rend xml:id="x1sh1a45" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">sf</rend>
+                        </dynam>
+                        <fermata xml:id="c1vc57v3" staff="1" startid="#b1c1qruz" shape="curved" />
+                        <fermata xml:id="lsiag6m" staff="2" startid="#kjv8i76" shape="curved" />
+                     </measure>
+                     <measure xml:id="p1yunqxn" n="10">
+                        <staff xml:id="y1l57zqf" n="1">
+                           <layer xml:id="al44m0j" n="1">
+                              <beam xml:id="epzmn2g">
+                                 <note xml:id="fltkxdq" dur.ppq="64" dur="16" oct="5" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                                 <note xml:id="i12z1juo" dur.ppq="64" dur="16" oct="5" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="j1glxhxh" dur.ppq="64" dur="16" oct="4" pname="a" color="#000000" stem.dir="down">
+                                    <accid xml:id="k1qotxb" accid="f" />
+                                 </note>
+                                 <note xml:id="l1fhqj9a" dur.ppq="64" dur="16" oct="4" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                              </beam>
+                              <beam xml:id="n12fggm">
+                                 <note xml:id="oy32sw1" dur.ppq="64" dur="16" oct="4" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="qma8itr" dur.ppq="64" dur="16" oct="4" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="s1u1ns9u" dur.ppq="64" dur="16" oct="4" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="um5fbs0" dur.ppq="64" dur="16" oct="4" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              </beam>
+                              <note xml:id="wxwpxjb" dur.ppq="256" dur="4" oct="4" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="ztjswsd" n="2">
+                           <layer xml:id="y198jmb5" n="3">
+                              <rest xml:id="zefckqm" dur.ppq="768" dur="1" />
+                           </layer>
+                        </staff>
+                        <dynam xml:id="b1qnholr" staff="1" tstamp="1" vgrp="860">
+                           <rend xml:id="c12mso1k" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">p</rend>
+                        </dynam>
+                        <slur xml:id="h18s989w" color="#000000" startid="#fltkxdq" endid="#wxwpxjb" curvedir="above" />
+                     </measure>
+                     <measure xml:id="akqbfhs" n="11">
+                        <staff xml:id="j92hffj" n="1">
+                           <layer xml:id="l65gvyr" n="1">
+                              <note xml:id="mmdsbiz" dots="1" dur.ppq="768" dur="2" oct="5" pname="a" color="#000000" stem.dir="down">
+                                 <accid xml:id="n3foqll" accid="f" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="kuuforg" n="2">
+                           <layer xml:id="o1hb3n0y" n="3">
+                              <beam xml:id="pra7jj5">
+                                 <note xml:id="q11tmf3h" dur.ppq="64" dur="16" oct="4" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                                 <note xml:id="s1u2e9yz" dur.ppq="64" dur="16" oct="4" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="t14a0560" dur.ppq="64" dur="16" oct="3" pname="a" color="#000000" stem.dir="down">
+                                    <accid xml:id="u1imyjtq" accid="f" />
+                                 </note>
+                                 <note xml:id="v8tls7g" dur.ppq="64" dur="16" oct="3" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                              </beam>
+                              <beam xml:id="x1ua778b">
+                                 <note xml:id="yta66pz" dur.ppq="64" dur="16" oct="4" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="z124hq1t" dur.ppq="64" dur="16" oct="4" pname="d" color="#000000" stem.dir="down">
+                                    <accid xml:id="a1n012ql" accid="f" />
+                                 </note>
+                                 <note xml:id="bbbbvsu" dur.ppq="64" dur="16" oct="4" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="cydra84" dur.ppq="64" dur="16" oct="4" pname="d" color="#000000" stem.dir="down" accid.ges="f" />
+                              </beam>
+                              <note xml:id="e11fzdbb" dur.ppq="256" dur="4" oct="4" pname="c" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <sb xml:id="qq3fms7" />
+                     <measure xml:id="fns1l50" metcon="false" n="12">
+                        <staff xml:id="o12u8uyf" n="1" visible="true">
+                           <layer xml:id="r1r4y1cn" n="1">
+                              <chord xml:id="u1k0u6gq" dots="1" dur.ppq="768" dur="2" stem.dir="down">
+                                 <note xml:id="s1bey9nj" oct="4" pname="g" color="#000000">
+                                    <accid xml:id="t149fr2n" accid="f" />
+                                 </note>
+                                 <note xml:id="vibcc0j" oct="5" pname="e" color="#000000" accid.ges="f" />
+                                 <note xml:id="x1w48e0u" oct="5" pname="g" color="#000000">
+                                    <accid xml:id="y92y7r3" accid="f" />
+                                 </note>
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="p1x805dr" n="2" visible="true">
+                           <layer xml:id="zj0cr76" n="3">
+                              <beam xml:id="adlrrmh">
+                                 <note xml:id="b15a5cff" dur.ppq="64" dur="16" oct="2" pname="c" color="#000000" stem.dir="up" />
+                                 <note xml:id="c1fzvk6i" dur.ppq="64" dur="16" oct="2" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="e18h5dyw" dur.ppq="64" dur="16" oct="2" pname="a" color="#000000" stem.dir="up">
+                                    <accid xml:id="f11fjnnx" accid="f" />
+                                 </note>
+                                 <note xml:id="g1yb84w5" dur.ppq="64" dur="16" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              </beam>
+                              <beam xml:id="iqj178m">
+                                 <note xml:id="j151yfic" dur.ppq="64" dur="16" oct="2" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="l1wsf94v" dur.ppq="64" dur="16" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="n19y24sb" dur.ppq="64" dur="16" oct="2" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="p39f4x5" dur.ppq="64" dur="16" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              </beam>
+                              <note xml:id="r1j70qt8" dur.ppq="256" dur="4" oct="2" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="t1ek48v5" metcon="false" n="13">
+                        <staff xml:id="c1bk10an" n="1">
+                           <layer xml:id="e1di85ah" n="1">
+                              <chord xml:id="gksmspr" dots="1" dur.ppq="768" dur="2" stem.dir="down">
+                                 <note xml:id="fpbmso1" oct="4" pname="f" color="#000000" />
+                                 <note xml:id="h1z9mil" oct="5" pname="d" color="#000000">
+                                    <accid xml:id="i18k208u" accid="f" />
+                                 </note>
+                                 <note xml:id="jruyc20" oct="5" pname="f" color="#000000" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="d15w2vo8" n="2">
+                           <layer xml:id="kkenyzv" n="3">
+                              <beam xml:id="la7b20c">
+                                 <note xml:id="m1n7mxzl" dur.ppq="64" dur="16" oct="2" pname="d" color="#000000" stem.dir="up">
+                                    <accid xml:id="n1yrf1zb" accid="f" />
+                                 </note>
+                                 <note xml:id="o1jnxl6w" dur.ppq="64" dur="16" oct="2" pname="f" color="#000000" stem.dir="up" />
+                                 <note xml:id="p1m0thlc" dur.ppq="64" dur="16" oct="2" pname="a" color="#000000" stem.dir="up">
+                                    <accid xml:id="qmkgi87" accid="f" />
+                                 </note>
+                                 <note xml:id="rty0u5f" dur.ppq="64" dur="16" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              </beam>
+                              <beam xml:id="t1wmdug1">
+                                 <note xml:id="u1o5gcig" dur.ppq="64" dur="16" oct="2" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="wfx6sap" dur.ppq="64" dur="16" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="y2m5eom" dur.ppq="64" dur="16" oct="2" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="a1f23uw1" dur.ppq="64" dur="16" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              </beam>
+                              <note xml:id="c1lsxacg" dur.ppq="256" dur="4" oct="2" pname="a" color="#000000" stem.dir="up" accid.ges="f" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="ed4iwne" n="14">
+                        <staff xml:id="n1qwbfhw" n="1">
+                           <layer xml:id="p8qnmh8" n="1">
+                              <note xml:id="qlxya27" dur.ppq="256" dur="4" oct="5" pname="a" color="#000000" stem.dir="down">
+                                 <accid xml:id="r354dq6" accid="f" />
+                              </note>
+                              <chord xml:id="y1l0dmr3" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="wwajazj" oct="4" pname="b" color="#000000" accid.ges="f" />
+                                 <note xml:id="ze08en2" oct="5" pname="g" color="#000000">
+                                    <accid xml:id="a5c08ta" accid="f" />
+                                 </note>
+                              </chord>
+                              <note xml:id="b1yvfh9a" dur.ppq="256" dur="4" oct="4" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="o1ffour8" n="2">
+                           <layer xml:id="d1ypza0b" n="3">
+                              <rest xml:id="e81khob" dur.ppq="128" dur="8" />
+                              <note xml:id="f13gka09" dur.ppq="128" dur="8" oct="3" pname="f" color="#000000" stem.dir="down" />
+                              <chord xml:id="iiresn" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="gyvi795" oct="3" pname="g" color="#000000">
+                                    <accid xml:id="h1cyy2md" accid="f" />
+                                 </note>
+                                 <note xml:id="j1ph7snx" oct="4" pname="d" color="#000000">
+                                    <accid xml:id="kftshez" accid="f" />
+                                 </note>
+                              </chord>
+                              <chord xml:id="nh4f0wj" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="l1k7v20" oct="3" pname="g" color="#000000">
+                                    <accid xml:id="mnq7fr" accid="n" />
+                                 </note>
+                                 <note xml:id="ocynp6t" oct="4" pname="e" color="#000000" accid.ges="f" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <slur xml:id="sgt7igj" color="#000000" startid="#qlxya27" endid="#b1yvfh9a" curvedir="above" />
+                        <dynam xml:id="tk85fy8" staff="1" tstamp="1.7305" vgrp="750">
+                           <rend xml:id="u1idhku2" fontfam="Palatino" fontstyle="italic" fontweight="normal">cresc.</rend>
+                        </dynam>
+                     </measure>
+                     <measure xml:id="q1mc5xqo" n="15">
+                        <staff xml:id="zqae8ly" n="1">
+                           <layer xml:id="bihi12u" n="1">
+                              <note xml:id="c1l6wc0m" dur.ppq="512" dur="2" oct="5" pname="c" color="#000000" stem.dir="up" />
+                              <note xml:id="e117wfj8" dur.ppq="256" dur="4" oct="5" pname="d" color="#000000" stem.dir="up">
+                                 <accid xml:id="f3cybsj" accid="f" />
+                              </note>
+                           </layer>
+                           <layer xml:id="g1xincl2" n="2">
+                              <space xml:id="he3zevz" dur.ppq="256" dur="4" />
+                              <note xml:id="j1mtoxy" dur.ppq="256" dur="4" oct="4" pname="g" color="#000000" stem.dir="down">
+                                 <accid xml:id="kg8wbik" accid="f" />
+                              </note>
+                              <note xml:id="lnh9b1h" dur.ppq="256" dur="4" oct="4" pname="f" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="azsh2ps" n="2">
+                           <layer xml:id="mec45ae" n="3">
+                              <chord xml:id="pjum50b" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="n802z14" oct="3" pname="a" color="#000000">
+                                    <accid xml:id="oomxf1c" accid="f" />
+                                 </note>
+                                 <note xml:id="q19ciee6" oct="4" pname="e" color="#000000" accid.ges="f" />
+                              </chord>
+                              <note xml:id="s1x4oive" dur.ppq="256" dur="4" oct="3" pname="a" color="#000000" stem.dir="down">
+                                 <accid xml:id="thrfijb" accid="n" />
+                              </note>
+                              <note xml:id="u13zybjf" dur.ppq="256" dur="4" oct="3" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="d1918v9l" color="#000000" startid="#c1l6wc0m" endid="#e117wfj8" curvedir="above" />
+                        <hairpin xml:id="ireybkl" color="#000000" staff="1" tstamp="2" tstamp2="0m+3.9961" form="cres" vgrp="810" />
+                     </measure>
+                     <measure xml:id="w14p2nfl" n="16">
+                        <staff xml:id="f1k40n8p" n="1">
+                           <layer xml:id="hlk5qo5" n="1">
+                              <note xml:id="ibm59f6" dur.ppq="512" dur="2" oct="5" pname="f" color="#000000" stem.dir="up" />
+                              <note xml:id="k1hplg1u" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <note xml:id="n1i5kjci" dur.ppq="256" dur="4" oct="4" pname="f" color="#000000" stem.dir="down" />
+                              <note xml:id="o8lsc3n" dur.ppq="256" dur="4" oct="4" pname="a" color="#000000" stem.dir="down">
+                                 <accid xml:id="p1oe8gw3" accid="f" />
+                              </note>
+                              <note xml:id="q1tmcvfr" dur.ppq="256" dur="4" oct="4" pname="g" color="#000000" stem.dir="down">
+                                 <accid xml:id="r1qbg8jw" accid="f" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="g1hj6vmg" n="2">
+                           <layer xml:id="sjgsa2i" n="3">
+                              <chord xml:id="vbuje86" dur.ppq="512" dur="2" stem.dir="down">
+                                 <note xml:id="t1g3kkfi" oct="3" pname="a" color="#000000">
+                                    <accid xml:id="u1x61jdl" accid="f" />
+                                 </note>
+                                 <note xml:id="wxv7bb7" oct="4" pname="d" color="#000000">
+                                    <accid xml:id="x1yk58gy" accid="f" />
+                                 </note>
+                              </chord>
+                              <chord xml:id="acpttle" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="yag36hq" oct="3" pname="a" color="#000000" accid.ges="f" />
+                                 <note xml:id="bkvp1i0" oct="4" pname="c" color="#000000" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <slur xml:id="j1kbphmx" color="#000000" startid="#ibm59f6" endid="#k1hplg1u" curvedir="above" />
+                        <hairpin xml:id="m1simoih" color="#000000" staff="1" tstamp="1" tstamp2="0m+2.9961" form="dim" vgrp="790" />
+                     </measure>
+                     <sb xml:id="nnuuqwm" />
+                     <measure xml:id="c1ca1pau" n="17">
+                        <staff xml:id="ll6jwsg" n="1" visible="true">
+                           <layer xml:id="o3engul" n="1">
+                              <note xml:id="shdlth" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                              <note xml:id="v1ytumip" dur.ppq="256" dur="4" oct="5" pname="d" color="#000000" stem.dir="down">
+                                 <accid xml:id="wlwvdwa" accid="f" />
+                              </note>
+                              <rest xml:id="xll4p18" dur.ppq="256" dur="4" />
+                           </layer>
+                           <layer xml:id="y8h6a1n" n="2">
+                              <note xml:id="z1dtyrfb" dur.ppq="256" dur="4" oct="4" pname="g" color="#000000" stem.dir="down">
+                                 <accid xml:id="a8e4eyz" accid="f" />
+                              </note>
+                              <note xml:id="btdvsfa" dur.ppq="256" dur="4" oct="4" pname="f" color="#000000" stem.dir="down" />
+                              <space xml:id="c1prjk2r" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="muhausp" n="2" visible="true">
+                           <layer xml:id="d9sryui" n="3">
+                              <chord xml:id="gxep3ek" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="ei2lepy" oct="3" pname="a" color="#000000">
+                                    <accid xml:id="f16g3kwn" accid="f" />
+                                 </note>
+                                 <note xml:id="hkh7r1f" oct="4" pname="c" color="#000000" />
+                              </chord>
+                              <chord xml:id="ku1dpwg" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="i408s4l" oct="3" pname="d" color="#000000">
+                                    <accid xml:id="j1e1mv0o" accid="f" />
+                                 </note>
+                                 <note xml:id="l16oyqus" oct="4" pname="d" color="#000000">
+                                    <accid xml:id="m1ekunrr" accid="f" />
+                                 </note>
+                              </chord>
+                              <rest xml:id="n822rfl" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <dynam xml:id="pgltawb" staff="1" tstamp="1" vgrp="860">
+                           <rend xml:id="qbo2cl4" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">p</rend>
+                        </dynam>
+                        <slur xml:id="u1b8erev" color="#000000" startid="#shdlth" endid="#v1ytumip" curvedir="above" />
+                     </measure>
+                     <measure xml:id="o1ckmp2w" n="18">
+                        <staff xml:id="x1brxgj8" n="1">
+                           <layer xml:id="z1hk8not" n="1">
+                              <note xml:id="d17uqtow" dur.ppq="512" dur="2" oct="4" pname="a" color="#000000" stem.dir="up">
+                                 <accid xml:id="e1xbf1vr" accid="f" />
+                              </note>
+                              <note xml:id="gpunf37" dur.ppq="256" dur="4" oct="4" pname="g" color="#000000" stem.dir="up">
+                                 <accid xml:id="hjc3bb6" accid="f" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="y14dmvxc" n="2">
+                           <layer xml:id="iu0efng" n="3">
+                              <note xml:id="j1iwrec1" dur.ppq="512" dur="2" oct="4" pname="f" color="#000000" stem.dir="down" />
+                              <note xml:id="khvma8v" dur.ppq="256" dur="4" oct="4" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                           </layer>
+                        </staff>
+                        <dir xml:id="a1bp4crj" staff="1" tstamp="1" vgrp="710">
+                           <rend xml:id="b1gfewv" fontfam="Palatino" fontstyle="italic" fontweight="normal">teneramente</rend>
+                        </dir>
+                        <slur xml:id="f11a32cu" color="#000000" startid="#d17uqtow" endid="#gpunf37" curvedir="below" />
+                     </measure>
+                     <measure xml:id="mzyoxwi" n="19">
+                        <staff xml:id="v1yxdwmw" n="1">
+                           <layer xml:id="x1371uqf" n="1">
+                              <note xml:id="y19p9nrh" dur.ppq="512" dur="2" oct="5" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                              <note xml:id="b1jb9ze8" dur.ppq="256" dur="4" oct="5" pname="a" color="#000000" stem.dir="down">
+                                 <accid xml:id="c1isunxr" accid="f" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="w7cbp6k" n="2">
+                           <layer xml:id="dlzgpmr" n="3">
+                              <chord xml:id="g2am7u9" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="e1q00kfz" oct="4" pname="e" color="#000000" accid.ges="f" />
+                                 <note xml:id="hpodis6" oct="4" pname="g" color="#000000">
+                                    <accid xml:id="i199ra83" accid="f" />
+                                 </note>
+                              </chord>
+                              <chord xml:id="l1g2e0ds" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="j1tagcfq" oct="4" pname="d" color="#000000">
+                                    <accid xml:id="k1txra2i" accid="n" />
+                                 </note>
+                                 <note xml:id="m1qibx7p" oct="4" pname="f" color="#000000" />
+                              </chord>
+                              <rest xml:id="n1ne52lr" dur.ppq="256" dur="4" />
+                              <clef xml:id="ztxrck6" shape="F" color="#000000" line="4" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="afipb9o" color="#000000" startid="#y19p9nrh" endid="#b1jb9ze8" curvedir="above" />
+                     </measure>
+                     <measure xml:id="ot0bqay" n="20">
+                        <staff xml:id="x1mw2qbm" n="1">
+                           <layer xml:id="aa9h661" n="1">
+                              <note xml:id="b19ib3i0" dur.ppq="256" dur="4" oct="5" pname="a" color="#000000" stem.dir="down">
+                                 <accid xml:id="c1h3ai3f" accid="f" />
+                              </note>
+                              <note xml:id="e2hdmwu" dur.ppq="256" dur="4" oct="5" pname="g" color="#000000" stem.dir="down">
+                                 <accid xml:id="fk9s98r" accid="f" />
+                              </note>
+                              <rest xml:id="g1nw3gsk" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="y1h5bsp5" n="2">
+                           <layer xml:id="h1b4uq5i" n="3">
+                              <note xml:id="i14iczs1" dur.ppq="512" dur="2" oct="3" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                              <note xml:id="k2xjwit" dur.ppq="256" dur="4" oct="3" pname="e" color="#000000" stem.dir="down">
+                                 <accid xml:id="l118bfpk" accid="ff" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <slur xml:id="dj4cq22" color="#000000" startid="#b19ib3i0" endid="#e2hdmwu" curvedir="above" />
+                     </measure>
+                     <measure xml:id="m96m1mx" n="21">
+                        <staff xml:id="v1l77258" n="1">
+                           <layer xml:id="xf7y968" n="1">
+                              <note xml:id="b89szpc" dur.ppq="512" dur="2" oct="5" pname="f" color="#000000" stem.dir="down">
+                                 <accid xml:id="c3554ak" accid="s" />
+                              </note>
+                              <note xml:id="dih2ufw" dur.ppq="256" dur="4" oct="5" pname="f" color="#000000" stem.dir="down" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="w1ig3v3n" n="2">
+                           <layer xml:id="f1cmyik5" n="3">
+                              <note xml:id="g2pvsro" dur.ppq="256" dur="4" oct="3" pname="d" color="#000000" stem.dir="down" />
+                              <note xml:id="hduchr8" dur.ppq="256" dur="4" oct="3" pname="c" color="#000000" stem.dir="up">
+                                 <accid xml:id="i1c4aju3" accid="s" />
+                              </note>
+                              <note xml:id="j1iegus6" dur.ppq="256" dur="4" oct="3" pname="d" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <dynam xml:id="yie4vzy" staff="1" tstamp="1" vgrp="750">
+                           <rend xml:id="zqqk9dg" fontfam="Palatino" fontstyle="italic" fontweight="normal">cresc.</rend>
+                        </dynam>
+                     </measure>
+                     <measure xml:id="kpc5x3t" n="22">
+                        <staff xml:id="tpa6169" n="1">
+                           <layer xml:id="vvosudw" n="1">
+                              <note xml:id="w1ljjcth" dur.ppq="256" dur="4" oct="5" pname="a" color="#000000" stem.dir="down">
+                                 <accid xml:id="x1oidykr" accid="n" />
+                              </note>
+                              <note xml:id="zjqt8a8" dur.ppq="256" dur="4" oct="5" pname="g" color="#000000" stem.dir="down">
+                                 <accid xml:id="a11dzn6x" accid="n" />
+                              </note>
+                              <note xml:id="b1ycwp1x" dur.ppq="256" dur="4" oct="4" pname="b" color="#000000" stem.dir="down">
+                                 <accid xml:id="c1c9iyva" accid="n" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="usimppw" n="2">
+                           <layer xml:id="d1ey3sn6" n="3">
+                              <note xml:id="e16pxmd8" dur.ppq="256" dur="4" oct="3" pname="d" color="#000000" stem.dir="up">
+                                 <accid xml:id="fbe861" accid="s" />
+                              </note>
+                              <note xml:id="g1wu8tao" dur.ppq="256" dur="4" oct="3" pname="e" color="#000000" stem.dir="up">
+                                 <accid xml:id="hkb5hgm" accid="n" />
+                              </note>
+                              <note xml:id="ilhzasu" dur.ppq="256" dur="4" oct="3" pname="g" color="#000000" stem.dir="up" />
+                           </layer>
+                           <layer xml:id="k1p48hc8" n="4">
+                              <note xml:id="leq371m" dots="1" dur.ppq="768" dur="2" oct="2" pname="g" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="yju810h" color="#000000" startid="#w1ljjcth" endid="#b1ycwp1x" curvedir="above" />
+                        <tie xml:id="j1kmtsx2" startid="#ilhzasu" endid="#crsg63m" curvedir="above" />
+                     </measure>
+                     <measure xml:id="mrzm2i4" n="23">
+                        <staff xml:id="vqmdc56" n="1">
+                           <layer xml:id="xpvl899" n="1">
+                              <note xml:id="y1880c15" dur.ppq="512" dur="2" oct="5" pname="c" color="#000000" stem.dir="up">
+                                 <accid xml:id="z1m95on7" accid="s" />
+                              </note>
+                              <note xml:id="ajk4wo1" dur.ppq="256" dur="4" oct="5" pname="d" color="#000000" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="w1l4azvk" n="2">
+                           <layer xml:id="b1wlswi7" n="3">
+                              <note xml:id="crsg63m" dur.ppq="256" dur="4" oct="3" pname="g" color="#000000" stem.dir="up" />
+                              <note xml:id="d1yqhvu5" dur.ppq="256" dur="4" oct="3" pname="g" color="#000000" stem.dir="up" />
+                              <beam xml:id="eeis3xf">
+                                 <note xml:id="ffszp8r" dur.ppq="128" dur="8" oct="3" pname="f" color="#000000" stem.dir="up">
+                                    <accid xml:id="g8hdp5j" accid="s" />
+                                 </note>
+                                 <note xml:id="hkhxs2q" dur.ppq="128" dur="8" oct="4" pname="f" color="#000000" stem.dir="up">
+                                    <accid xml:id="i1v5aekg" accid="s" />
+                                 </note>
+                              </beam>
+                           </layer>
+                           <layer xml:id="j18objsb" n="4">
+                              <note xml:id="kh9ey6x" dots="1" dur.ppq="768" dur="2" oct="2" pname="a" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <sb xml:id="w188sr7i" />
+                     <measure xml:id="lp8qo7v" n="24">
+                        <staff xml:id="u17d1kag" n="1" visible="true">
+                           <layer xml:id="xcph6g4" n="1">
+                              <chord xml:id="axun0zh" dur.ppq="512" dur="2" stem.dir="down">
+                                 <note xml:id="z137cxgx" oct="4" pname="a" color="#000000" />
+                                 <note xml:id="b1can4o0" oct="5" pname="f" color="#000000">
+                                    <accid xml:id="c1h7zzqo" accid="s" />
+                                 </note>
+                              </chord>
+                              <chord xml:id="e19hvk3g" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="d1we5egs" oct="4" pname="g" color="#000000" />
+                                 <note xml:id="f1qy2cij" oct="5" pname="e" color="#000000">
+                                    <accid xml:id="g1xcpjrc" accid="n" />
+                                 </note>
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="v16clxb1" n="2" visible="true">
+                           <layer xml:id="h11l7ff4" n="3">
+                              <rest xml:id="ifkbmhi" dur.ppq="128" dur="8" />
+                              <beam xml:id="j1w1kel9">
+                                 <note xml:id="koukvva" dur.ppq="128" dur="8" oct="3" pname="a" color="#000000" stem.dir="down" />
+                                 <note xml:id="l1ihu8ep" dur.ppq="128" dur="8" oct="3" pname="g" color="#000000" stem.dir="down">
+                                    <accid xml:id="m1hn1cky" accid="s" />
+                                 </note>
+                                 <note xml:id="nau3pwe" dur.ppq="128" dur="8" oct="3" pname="a" color="#000000" stem.dir="down" />
+                                 <note xml:id="ond3m9" dur.ppq="128" dur="8" oct="3" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                                 <note xml:id="qma7ohp" dur.ppq="128" dur="8" oct="4" pname="c" color="#000000" stem.dir="down">
+                                    <accid xml:id="r199qk1e" accid="s" />
+                                 </note>
+                              </beam>
+                           </layer>
+                        </staff>
+                        <hairpin xml:id="yn5b85a" color="#000000" staff="1" tstamp="1" tstamp2="0m+3.9961" form="dim" vgrp="660" />
+                     </measure>
+                     <measure xml:id="s3f7jug" n="25">
+                        <staff xml:id="behy4oo" n="1">
+                           <layer xml:id="d15ypy5r" n="1">
+                              <chord xml:id="f1cpbhxc" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="eor34jg" oct="4" pname="g" color="#000000" />
+                                 <note xml:id="hgrw9nh" oct="5" pname="e" color="#000000">
+                                    <accid xml:id="i11tktv4" accid="n" />
+                                 </note>
+                              </chord>
+                              <chord xml:id="ltmjsgz" dur.ppq="256" dur="4" stem.dir="up">
+                                 <note xml:id="jx3zaei" oct="4" pname="f" color="#000000">
+                                    <accid xml:id="k1e51sry" accid="s" />
+                                 </note>
+                                 <note xml:id="m1q3np5f" oct="5" pname="d" color="#000000" />
+                              </chord>
+                              <chord xml:id="pein17h" dur.ppq="256" dur="4" stem.dir="up">
+                                 <note xml:id="nrjwz3r" oct="4" pname="f" color="#000000">
+                                    <accid xml:id="otsdos6" accid="n" />
+                                 </note>
+                                 <note xml:id="q1axhx5f" oct="5" pname="d" color="#000000" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="cfxana" n="2">
+                           <layer xml:id="r34108d" n="3">
+                              <note xml:id="s1uf0rea" dur.ppq="256" dur="4" oct="4" pname="c" color="#000000" stem.dir="up">
+                                 <accid xml:id="tu17mwh" accid="s" />
+                              </note>
+                              <note xml:id="ue8dom0" dur.ppq="256" dur="4" oct="4" pname="d" color="#000000" stem.dir="up" />
+                              <note xml:id="v1lnz4at" dur.ppq="256" dur="4" oct="4" pname="d" color="#000000" stem.dir="up" />
+                           </layer>
+                           <layer xml:id="wa1bml6" n="4">
+                              <note xml:id="x1tosdc0" dots="1" dur.ppq="768" dur="2" oct="3" pname="d" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="g1xb1v61" color="#000000" startid="#eor34jg" endid="#m1q3np5f" curvedir="above" />
+                     </measure>
+                     <measure xml:id="y154u48h" n="26">
+                        <staff xml:id="h1hrpddh" n="1">
+                           <layer xml:id="j7blumm" n="1">
+                              <note xml:id="k16xc8cw" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="up">
+                                 <accid xml:id="l1dqgpgs" accid="f" />
+                              </note>
+                              <beam xml:id="o1v5gtpi">
+                                 <note xml:id="p5mjkh1" dots="1" dur.ppq="192" dur="8" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="rdod19q" dur.ppq="64" dur="16" oct="5" pname="g" color="#000000" stem.dir="up" />
+                              </beam>
+                              <beam xml:id="s1jqx61h">
+                                 <note xml:id="taecvn0" dots="1" dur.ppq="192" dur="8" oct="5" pname="c" color="#000000" stem.dir="up" />
+                                 <note xml:id="uzsbq2z" dur.ppq="64" dur="16" oct="5" pname="d" color="#000000" stem.dir="up" />
+                              </beam>
+                           </layer>
+                           <layer xml:id="vbfilvl" n="2">
+                              <rest xml:id="wv7txsm" dur.ppq="256" dur="4" />
+                              <beam xml:id="x178ej26">
+                                 <note xml:id="y1yhq7l3" dots="1" dur.ppq="192" dur="8" oct="4" pname="e" color="#000000" stem.dir="down">
+                                    <accid xml:id="zjoz4yi" accid="f" />
+                                 </note>
+                                 <note xml:id="acyer7" dur.ppq="64" dur="16" oct="4" pname="e" color="#000000" stem.dir="down">
+                                    <accid xml:id="b1bvj1pt" accid="n" />
+                                 </note>
+                              </beam>
+                              <note xml:id="cwy1rx3" dur.ppq="256" dur="4" oct="4" pname="f" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="i10ouubq" n="2">
+                           <layer xml:id="dud1bgf" n="3">
+                              <rest xml:id="eyjmi5" dur.ppq="256" dur="4" />
+                              <beam xml:id="f1tkrale">
+                                 <note xml:id="gieyhk3" dots="1" dur.ppq="192" dur="8" oct="4" pname="c" color="#000000" stem.dir="down">
+                                    <accid xml:id="hd6acxg" accid="n" />
+                                 </note>
+                                 <note xml:id="i11c3707" dur.ppq="64" dur="16" oct="3" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                              </beam>
+                              <beam xml:id="k1d2iiby">
+                                 <note xml:id="l6kpea3" dots="1" dur.ppq="192" dur="8" oct="3" pname="a" color="#000000" stem.dir="down" />
+                                 <note xml:id="m1ercacx" dur.ppq="64" dur="16" oct="3" pname="b" color="#000000" stem.dir="down">
+                                    <accid xml:id="n1n25k97" accid="n" />
+                                 </note>
+                              </beam>
+                           </layer>
+                        </staff>
+                        <slur xml:id="mc6rz2h" color="#000000" startid="#k16xc8cw" endid="#av8bere" curvedir="above" />
+                        <tie xml:id="n1sl59gq" startid="#k16xc8cw" endid="#p5mjkh1" curvedir="above" />
+                     </measure>
+                     <measure xml:id="o19qtf88" n="27">
+                        <staff xml:id="x18zccww" n="1">
+                           <layer xml:id="ziu26ar" n="1">
+                              <note xml:id="av8bere" dur.ppq="128" dur="8" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <rest xml:id="cuuc9cb" dur.ppq="128" dur="8" />
+                              <rest xml:id="d41dx7g" dur.ppq="256" dur="4" />
+                              <rest xml:id="e1jbzga0" dur.ppq="256" dur="4" />
+                           </layer>
+                           <layer xml:id="f16w1q88" n="2">
+                              <space xml:id="h3e9ng4" dur.ppq="128" dur="8" />
+                              <space xml:id="g1yqzxx3" dur.ppq="128" dur="8" />
+                              <space xml:id="i1kh47xg" dur.ppq="256" dur="4" />
+                              <space xml:id="j1nqw04i" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="yvgvws" n="2">
+                           <layer xml:id="kfsva4q" n="3">
+                              <beam xml:id="l7fm5ir">
+                                 <note xml:id="m1hy0rxe" dur.ppq="128" dur="8" oct="4" pname="c" color="#000000" stem.dir="down" />
+                                 <rest xml:id="n2fm0da" dur.ppq="64" dur="16" />
+                                 <note xml:id="o1646c9p" dur.ppq="64" dur="16" oct="3" pname="g" color="#000000" stem.dir="down" />
+                              </beam>
+                              <beam xml:id="p1wsez53">
+                                 <note xml:id="q1q7ad5h" dots="1" dur.ppq="192" dur="8" oct="3" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="raid9l8" dur.ppq="64" dur="16" oct="3" pname="d" color="#000000" stem.dir="down" />
+                              </beam>
+                              <note xml:id="s15y7qu3" dur.ppq="128" dur="8" oct="3" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                              <rest xml:id="u8i0d0g" dur.ppq="128" dur="8" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <pb xml:id="g17qu95c" />
+                     <measure xml:id="v1q0un77" n="28">
+                        <staff xml:id="e1d219e3" n="1" visible="true">
+                           <layer xml:id="h4pg4ct" n="1">
+                              <note xml:id="i1tfbr5s" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <beam xml:id="mpwq9h8">
+                                 <note xml:id="n1037h2t" dots="1" dur.ppq="192" dur="8" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="p10wh2dx" dur.ppq="64" dur="16" oct="5" pname="f" color="#000000" stem.dir="up" />
+                              </beam>
+                              <beam xml:id="qac0wpv">
+                                 <note xml:id="r1dg9wpz" dots="1" dur.ppq="192" dur="8" oct="5" pname="d" color="#000000" stem.dir="up" />
+                                 <note xml:id="sve3t6h" dur.ppq="64" dur="16" oct="5" pname="c" color="#000000" stem.dir="up" />
+                              </beam>
+                           </layer>
+                           <layer xml:id="t12q4ltf" n="2">
+                              <rest xml:id="umdm72a" dur.ppq="256" dur="4" />
+                              <beam xml:id="v1nngyem">
+                                 <note xml:id="w1nz4r1z" dots="1" dur.ppq="192" dur="8" oct="4" pname="g" color="#000000" stem.dir="down">
+                                    <accid xml:id="x1tzowqf" accid="f" />
+                                 </note>
+                                 <note xml:id="yiq0x5w" dur.ppq="64" dur="16" oct="4" pname="f" color="#000000" stem.dir="down" />
+                              </beam>
+                              <beam xml:id="z1x8jpep">
+                                 <note xml:id="aumgzug" dots="1" dur.ppq="192" dur="8" oct="4" pname="f" color="#000000" stem.dir="down" />
+                                 <note xml:id="b14odgkb" dur.ppq="64" dur="16" oct="4" pname="g" color="#000000" stem.dir="down">
+                                    <accid xml:id="ckkiplo" accid="n" />
+                                 </note>
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="f1958eju" n="2" visible="true">
+                           <layer xml:id="dbhc1af" n="3">
+                              <rest xml:id="e7sgh1f" dur.ppq="256" dur="4" />
+                              <beam xml:id="f8834vw">
+                                 <note xml:id="g136tf76" dots="1" dur.ppq="192" dur="8" oct="4" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="h1xe3vmg" dur.ppq="64" dur="16" oct="3" pname="a" color="#000000" stem.dir="down" />
+                              </beam>
+                              <beam xml:id="i19t42i0">
+                                 <note xml:id="j17e8xjy" dots="1" dur.ppq="192" dur="8" oct="3" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                                 <note xml:id="ld9gl7t" dur.ppq="64" dur="16" oct="3" pname="e" color="#000000" stem.dir="down">
+                                    <accid xml:id="m1pdya77" accid="n" />
+                                 </note>
+                              </beam>
+                           </layer>
+                        </staff>
+                        <slur xml:id="kmm0kov" color="#000000" startid="#i1tfbr5s" endid="#zqbxsug" curvedir="above" />
+                        <tie xml:id="l1pbwy95" startid="#i1tfbr5s" endid="#n1037h2t" curvedir="above" />
+                     </measure>
+                     <measure xml:id="n23vcp3" n="29">
+                        <staff xml:id="wmetopz" n="1">
+                           <layer xml:id="ybxe2ey" n="1">
+                              <note xml:id="zqbxsug" dur.ppq="256" dur="4" oct="4" pname="f" color="#000000" stem.dir="up" />
+                              <rest xml:id="acyd14h" dur.ppq="256" dur="4" />
+                              <rest xml:id="b149nnce" dur.ppq="256" dur="4" />
+                           </layer>
+                           <layer xml:id="c146hzbn" n="2">
+                              <space xml:id="d1ptbui0" dur.ppq="128" dur="8" />
+                              <space xml:id="e1u4mwvr" dur.ppq="128" dur="8" />
+                              <space xml:id="f7uqb6q" dur.ppq="256" dur="4" />
+                              <space xml:id="g1ple1y6" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="x14ggawe" n="2">
+                           <layer xml:id="h188p8ha" n="3">
+                              <beam xml:id="i156oiwl">
+                                 <note xml:id="j1w0gv3x" dur.ppq="128" dur="8" oct="3" pname="f" color="#000000" stem.dir="down" />
+                                 <rest xml:id="k1x75rf5" dur.ppq="64" dur="16" />
+                                 <note xml:id="l1n2sl2" dur.ppq="64" dur="16" oct="3" pname="f" color="#000000" stem.dir="down" />
+                              </beam>
+                              <beam xml:id="m19e250k">
+                                 <note xml:id="n1thshtk" dots="1" dur.ppq="192" dur="8" oct="3" pname="d" color="#000000" stem.dir="down" />
+                                 <note xml:id="o1nnhz2q" dur.ppq="64" dur="16" oct="3" pname="c" color="#000000" stem.dir="down" />
+                              </beam>
+                              <note xml:id="p14eiojt" dur.ppq="128" dur="8" oct="2" pname="f" color="#000000" stem.dir="up" />
+                              <rest xml:id="qhnzv3s" dur.ppq="128" dur="8" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="rjzo5d" n="30">
+                        <staff xml:id="a1o50mhx" n="1">
+                           <layer xml:id="ca3rlan" n="1">
+                              <rest xml:id="d109xul4" dur.ppq="768" dur="1" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="b1o5r29f" n="2">
+                           <layer xml:id="en636gi" n="3">
+                              <note xml:id="f10sy73z" dur.ppq="512" dur="2" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              <beam xml:id="h14hgnt5">
+                                 <note xml:id="ivrwplu" dots="1" dur.ppq="192" dur="8" oct="2" pname="a" color="#000000" stem.dir="up" />
+                                 <note xml:id="j1o7dm7" dur.ppq="64" dur="16" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              </beam>
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="l1m6srw7" n="31">
+                        <staff xml:id="ujji8sm" n="1">
+                           <layer xml:id="wmi4yow" n="1">
+                              <note xml:id="xrpk04s" dur.ppq="512" dur="2" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <beam xml:id="abhgti4">
+                                 <note xml:id="b11v7x97" dots="1" dur.ppq="192" dur="8" oct="4" pname="d" color="#000000" stem.dir="up" />
+                                 <note xml:id="cv36ux" dur.ppq="64" dur="16" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="v100x3ba" n="2">
+                           <layer xml:id="ek6ngh0" n="3">
+                              <beam xml:id="f1o6c1k8">
+                                 <note xml:id="g1h5fij5" dur.ppq="64" dur="16" oct="3" pname="c" color="#000000" stem.dir="up" />
+                                 <note xml:id="h4o5ykz" dur.ppq="64" dur="16" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="j15h2w5v" dur.ppq="64" dur="16" oct="2" pname="a" color="#000000" stem.dir="up" />
+                                 <note xml:id="kg3ge64" dur.ppq="64" dur="16" oct="2" pname="g" color="#000000" stem.dir="up" />
+                              </beam>
+                              <beam xml:id="ll7zc4a">
+                                 <note xml:id="m1qqbh02" dur.ppq="128" dur="8" oct="2" pname="f" color="#000000" stem.dir="up" />
+                                 <rest xml:id="nday1lx" dur.ppq="64" dur="16" />
+                                 <note xml:id="ozxh4fp" dur.ppq="64" dur="16" oct="3" pname="g" color="#000000" stem.dir="up" />
+                              </beam>
+                              <beam xml:id="pkkv33q">
+                                 <note xml:id="qanzhkb" dur.ppq="128" dur="8" oct="3" pname="f" color="#000000" stem.dir="down" />
+                                 <rest xml:id="r1gmakqo" dur.ppq="64" dur="16" />
+                                 <note xml:id="snmwdqc" dur.ppq="64" dur="16" oct="3" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <slur xml:id="z1ajd0wu" color="#000000" startid="#xrpk04s" endid="#cv36ux" curvedir="below" />
+                     </measure>
+                     <measure xml:id="unp9k8x" n="32">
+                        <staff xml:id="d1sw62p4" n="1">
+                           <layer xml:id="f1djrq5b" n="1">
+                              <beam xml:id="g1bpren8">
+                                 <note xml:id="hq92aib" dur.ppq="64" dur="16" oct="4" pname="f" color="#000000" stem.dir="up" />
+                                 <note xml:id="j1kh308h" dur.ppq="64" dur="16" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="l1bnp0ee" dur.ppq="64" dur="16" oct="4" pname="d" color="#000000" stem.dir="up" />
+                                 <note xml:id="m3rdi80" dur.ppq="64" dur="16" oct="4" pname="c" color="#000000" stem.dir="up" />
+                              </beam>
+                              <note xml:id="n1w4clz0" dur.ppq="128" dur="8" oct="3" pname="b" color="#000000" stem.dir="up">
+                                 <accid xml:id="o1uka1jq" accid="n" />
+                              </note>
+                              <rest xml:id="pdwltn3" dur.ppq="128" dur="8" />
+                              <beam xml:id="q1fgw8xm">
+                                 <note xml:id="r1dpqba3" dots="1" dur.ppq="192" dur="8" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="tayfwlx" dur.ppq="64" dur="16" oct="4" pname="f" color="#000000" stem.dir="up" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="e13r2mr" n="2">
+                           <layer xml:id="u1uf8lzu" n="3">
+                              <note xml:id="v15f2mq8" dur.ppq="256" dur="4" oct="3" pname="d" color="#000000" stem.dir="down" />
+                              <rest xml:id="w7jm8xk" dots="1" dur.ppq="192" dur="8" />
+                              <beam xml:id="x1lnnlhh">
+                                 <note xml:id="y9h9px0" dur.ppq="64" dur="16" oct="3" pname="a" color="#000000" stem.dir="down">
+                                    <accid xml:id="z13o47pr" accid="f" />
+                                 </note>
+                                 <note xml:id="a1olq4nj" dur.ppq="128" dur="8" oct="3" pname="g" color="#000000" stem.dir="down" />
+                                 <rest xml:id="bmw7epb" dur.ppq="64" dur="16" />
+                                 <note xml:id="c1bhzysq" dur.ppq="64" dur="16" oct="3" pname="f" color="#000000" stem.dir="down" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <slur xml:id="idy0p6q" color="#000000" startid="#hq92aib" endid="#m3rdi80" curvedir="below" />
+                     </measure>
+                     <sb xml:id="o1w70yxn" />
+                     <measure xml:id="d1ftane8" n="33">
+                        <staff xml:id="m1s2rxmj" n="1" visible="true">
+                           <layer xml:id="pf58n35" n="1">
+                              <beam xml:id="q1ewy5f2">
+                                 <note xml:id="r1kjh0on" dur.ppq="64" dur="16" oct="4" pname="g" color="#000000" stem.dir="up" />
+                                 <note xml:id="t1jasj3i" dur.ppq="64" dur="16" oct="4" pname="f" color="#000000" stem.dir="up" />
+                                 <note xml:id="u1c5by03" dur.ppq="64" dur="16" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="wq9oknx" dur.ppq="64" dur="16" oct="4" pname="d" color="#000000" stem.dir="up" />
+                              </beam>
+                              <note xml:id="x1hxpm00" dur.ppq="256" dur="4" oct="4" pname="c" color="#000000" stem.dir="up" />
+                              <note xml:id="bqndh35" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="n1mwdb11" n="2" visible="true">
+                           <layer xml:id="eeu41uq" n="3">
+                              <note xml:id="fzvl7do" dur.ppq="256" dur="4" oct="3" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                              <rest xml:id="h4bnqw6" dur.ppq="256" dur="4" />
+                              <chord xml:id="jhatpmz" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="ilgj4q" oct="3" pname="c" color="#000000" />
+                                 <note xml:id="k17r7y19" oct="4" pname="c" color="#000000" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <slur xml:id="sgktyx" color="#000000" startid="#r1kjh0on" endid="#wq9oknx" curvedir="below" />
+                        <dynam xml:id="yvvhhfr" staff="1" tstamp="3" vgrp="860">
+                           <rend xml:id="z16on0aa" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">sf</rend>
+                        </dynam>
+                        <tie xml:id="dfrjaxo" startid="#bqndh35" endid="#x1ha4rz9" curvedir="above" />
+                     </measure>
+                     <measure xml:id="lzu1qum" n="34">
+                        <staff xml:id="u62o6g7" n="1">
+                           <layer xml:id="wkd58fz" n="1">
+                              <note xml:id="x1ha4rz9" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="down" accid.ges="f" />
+                              <chord xml:id="eanylr7" dur.ppq="512" dur="2" stem.dir="down">
+                                 <note xml:id="c1vp58k1" oct="5" pname="e" color="#000000" accid.ges="f" />
+                                 <note xml:id="gukojp3" oct="5" pname="a" color="#000000" />
+                                 <note xml:id="h14tcc93" oct="6" pname="c" color="#000000" />
+                                 <note xml:id="ixfax92" oct="6" pname="e" color="#000000" accid.ges="f" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="v3j6pq3" n="2">
+                           <layer xml:id="k1vejymk" n="3">
+                              <chord xml:id="m15gysy3" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="l1xifkmw" oct="3" pname="c" color="#000000" />
+                                 <note xml:id="n1hvrb9x" oct="4" pname="c" color="#000000" />
+                              </chord>
+                              <chord xml:id="p18mjlcg" dur.ppq="512" dur="2" stem.dir="up">
+                                 <note xml:id="ofk76di" oct="2" pname="f" color="#000000" />
+                                 <note xml:id="r11426y5" oct="3" pname="c" color="#000000" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <dynam xml:id="zwjaeph" staff="1" tstamp="2" vgrp="860">
+                           <rend xml:id="a6bu5br" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">sf</rend>
+                        </dynam>
+                        <fermata xml:id="f1gfpr2" staff="1" startid="#eanylr7" shape="curved" />
+                        <fermata xml:id="qj2unvl" staff="2" startid="#p18mjlcg" shape="curved" />
+                     </measure>
+                     <measure xml:id="s3poha0" n="35">
+                        <staff xml:id="b16kqc7i" n="1">
+                           <layer xml:id="d1bfa56t" n="1">
+                              <note xml:id="h19qvsjl" dur.ppq="256" dur="4" oct="5" pname="f" color="#000000" stem.dir="down" />
+                              <beam xml:id="jd1ewzp">
+                                 <note xml:id="kjxaiqo" dots="1" dur.ppq="192" dur="8" oct="5" pname="f" color="#000000" stem.dir="down" />
+                                 <note xml:id="l1hxpdha" dur.ppq="64" dur="16" oct="5" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                              </beam>
+                              <beam xml:id="o1ckmmyy">
+                                 <note xml:id="pc8fez6" dots="1" dur.ppq="192" dur="8" oct="5" pname="d" color="#000000" stem.dir="down" />
+                                 <note xml:id="qshz2qc" dur.ppq="64" dur="16" oct="5" pname="f" color="#000000" stem.dir="down">
+                                    <accid xml:id="r1hlch31" accid="s" />
+                                 </note>
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="cngd3zi" n="2">
+                           <layer xml:id="ss8ikp8" n="3">
+                              <rest xml:id="twkmno5" dur.ppq="256" dur="4" />
+                              <rest xml:id="u1c74vk2" dur.ppq="256" dur="4" />
+                              <clef xml:id="nl6zbn4" shape="G" color="#000000" line="2" />
+                              <note xml:id="vtzmzfg" dur.ppq="256" dur="4" oct="4" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                           </layer>
+                        </staff>
+                        <dynam xml:id="e1izeg4g" staff="1" tstamp="1" vgrp="860">
+                           <rend xml:id="fvwfsrm" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">p</rend>
+                        </dynam>
+                        <tie xml:id="i1q3wcxq" startid="#h19qvsjl" endid="#kjxaiqo" curvedir="above" />
+                        <tie xml:id="xjtyend" startid="#vtzmzfg" endid="#qresyoa" curvedir="above" />
+                     </measure>
+                     <measure xml:id="y53j1a1" n="36">
+                        <staff xml:id="h13koqax" n="1">
+                           <layer xml:id="jkss81v" n="1">
+                              <note xml:id="k1mu2w3y" dur.ppq="128" dur="8" oct="5" pname="g" color="#000000" stem.dir="down" />
+                              <rest xml:id="lwhsel2" dur.ppq="128" dur="8" />
+                              <rest xml:id="m1gbi35c" dur.ppq="256" dur="4" />
+                              <rest xml:id="n13fr0yo" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="i1revruk" n="2">
+                           <layer xml:id="osolhud" n="3">
+                              <beam xml:id="p1ot2c0w">
+                                 <note xml:id="qresyoa" dur.ppq="128" dur="8" oct="4" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <rest xml:id="s14za9n2" dur.ppq="64" dur="16" />
+                                 <note xml:id="t1l5o932" dur.ppq="64" dur="16" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="vek1h3j" dots="1" dur.ppq="192" dur="8" oct="4" pname="c" color="#000000" stem.dir="up" />
+                                 <note xml:id="w143wl0j" dur.ppq="64" dur="16" oct="4" pname="d" color="#000000" stem.dir="up" />
+                              </beam>
+                              <note xml:id="x1ciuydg" dur.ppq="128" dur="8" oct="4" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <rest xml:id="znt6u1z" dur.ppq="128" dur="8" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="ag0gmzh" n="37">
+                        <staff xml:id="j1vxuu77" n="1">
+                           <layer xml:id="l18qng51" n="1">
+                              <note xml:id="m1bvsfry" dur.ppq="256" dur="4" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                              <beam xml:id="pjjtw9j">
+                                 <note xml:id="q1dh911x" dots="1" dur.ppq="192" dur="8" oct="5" pname="e" color="#000000" stem.dir="up" accid.ges="f" />
+                                 <note xml:id="s14rtj8m" dur.ppq="64" dur="16" oct="5" pname="g" color="#000000" stem.dir="up" />
+                              </beam>
+                              <beam xml:id="u3ja68v">
+                                 <note xml:id="v1ghwrfr" dots="1" dur.ppq="192" dur="8" oct="5" pname="c" color="#000000" stem.dir="up" />
+                                 <note xml:id="w7dzn0d" dur.ppq="64" dur="16" oct="5" pname="f" color="#000000" stem.dir="up" />
+                              </beam>
+                           </layer>
+                           <layer xml:id="xzxcxan" n="2">
+                              <rest xml:id="y66uqjw" dur.ppq="256" dur="4" />
+                              <rest xml:id="z7fz6na" dur.ppq="256" dur="4" />
+                              <note xml:id="a11gs0qi" dur.ppq="256" dur="4" oct="4" pname="a" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="k1ol072b" n="2">
+                           <layer xml:id="b15pnl48" n="3">
+                              <rest xml:id="c13di37n" dur.ppq="256" dur="4" />
+                              <rest xml:id="d1k68cj5" dur.ppq="256" dur="4" />
+                              <clef xml:id="t17godsy" shape="F" color="#000000" line="4" />
+                              <note xml:id="eoog4n8" dur.ppq="256" dur="4" oct="3" pname="f" color="#000000" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <tie xml:id="o15akes0" startid="#m1bvsfry" endid="#q1dh911x" curvedir="above" />
+                        <tie xml:id="f1s5qlj3" startid="#eoog4n8" endid="#geabiek" curvedir="above" />
+                     </measure>
+                     <sb xml:id="r113hs5g" />
+                     <measure xml:id="g13n7rsl" n="38">
+                        <staff xml:id="p75ijok" n="1" visible="true">
+                           <layer xml:id="s1xb1yy9" n="1">
+                              <note xml:id="t1l9piif" dur.ppq="256" dur="4" oct="5" pname="d" color="#000000" stem.dir="up" />
+                              <rest xml:id="u1pivm4z" dots="1" dur.ppq="192" dur="8" />
+                              <beam xml:id="v1npiygv">
+                                 <note xml:id="woxg7ql" dur.ppq="64" dur="16" oct="4" pname="g" color="#000000" stem.dir="up" />
+                                 <note xml:id="x1ey0frw" dots="1" dur.ppq="192" dur="8" oct="4" pname="c" color="#000000" stem.dir="up" />
+                                 <note xml:id="y16s4avb" dur.ppq="64" dur="16" oct="4" pname="f" color="#000000" stem.dir="up" />
+                              </beam>
+                           </layer>
+                           <layer xml:id="zrvqhx2" n="2">
+                              <note xml:id="a8cfwgu" dur.ppq="256" dur="4" oct="4" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                              <space xml:id="c6xvlho" dur.ppq="256" dur="4" />
+                              <space xml:id="d11qndl0" dur.ppq="256" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="qmmi779" n="2" visible="true">
+                           <layer xml:id="ep017nw" n="3">
+                              <beam xml:id="f19mxd6c">
+                                 <note xml:id="geabiek" dots="1" dur.ppq="192" dur="8" oct="3" pname="f" color="#000000" stem.dir="down" />
+                                 <note xml:id="hp0m9rs" dur.ppq="64" dur="16" oct="3" pname="b" color="#000000" stem.dir="down" accid.ges="f" />
+                              </beam>
+                              <beam xml:id="j13uvpxk">
+                                 <note xml:id="k1bg8vqt" dots="1" dur.ppq="192" dur="8" oct="3" pname="d" color="#000000" stem.dir="down" />
+                                 <note xml:id="l16lkomg" dur.ppq="64" dur="16" oct="3" pname="g" color="#000000" stem.dir="down" />
+                              </beam>
+                              <beam xml:id="m1ly97cv">
+                                 <note xml:id="n1bfxkjt" dots="1" dur.ppq="192" dur="8" oct="3" pname="c" color="#000000" stem.dir="down" />
+                                 <note xml:id="oy8u0ri" dur.ppq="64" dur="16" oct="3" pname="f" color="#000000" stem.dir="down" />
+                              </beam>
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="plwa2hi" right="end" n="39">
+                        <staff xml:id="y16dhtf0" n="1">
+                           <layer xml:id="a124wnnt" n="1">
+                              <note xml:id="b1sbpor0" dur.ppq="128" dur="8" oct="3" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              <rest xml:id="d1mcu5dg" dur.ppq="128" dur="8" />
+                              <chord xml:id="i10fvi29" dur.ppq="256" dur="4" stem.dir="down">
+                                 <note xml:id="hwbjwjb" oct="4" pname="a" color="#000000" />
+                                 <note xml:id="k1hhrb35" oct="5" pname="e" color="#000000" accid.ges="f" />
+                              </chord>
+                              <chord xml:id="r1rw44la" dur.ppq="128" dur="8" stem.dir="down">
+                                 <note xml:id="p1ra0n9h" oct="4" pname="b" color="#000000" accid.ges="f" />
+                                 <note xml:id="s17ww4eb" oct="5" pname="d" color="#000000" />
+                              </chord>
+                              <rest xml:id="tgv1fox" dur.ppq="128" dur="8" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="z1nemy8m" n="2">
+                           <layer xml:id="u1kqoa95" n="3">
+                              <note xml:id="vkeroxb" dur.ppq="128" dur="8" oct="2" pname="b" color="#000000" stem.dir="up" accid.ges="f" />
+                              <rest xml:id="x1n0q4j3" dur.ppq="128" dur="8" />
+                              <chord xml:id="z1mjnr5b" dur.ppq="256" dur="4" stem.dir="up">
+                                 <note xml:id="y1ehdkg7" oct="2" pname="f" color="#000000" />
+                                 <note xml:id="b1s7gigz" oct="3" pname="f" color="#000000" />
+                              </chord>
+                              <chord xml:id="e74qje0" dur.ppq="128" dur="8" stem.dir="up">
+                                 <note xml:id="c9qq2az" oct="1" pname="b" color="#000000" accid.ges="f" />
+                                 <note xml:id="f1av10nl" oct="2" pname="b" color="#000000" accid.ges="f" />
+                              </chord>
+                              <rest xml:id="ht3p0eh" dur.ppq="128" dur="8" />
+                           </layer>
+                        </staff>
+                        <dynam xml:id="eakqu82" staff="1" tstamp="2" vgrp="860">
+                           <rend xml:id="fndx5jb" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">sf</rend>
+                        </dynam>
+                        <fermata xml:id="jugzcq6" staff="1" startid="#i10fvi29" shape="curved" />
+                        <dynam xml:id="m1jgp9qo" staff="1" tstamp="3" vgrp="860">
+                           <rend xml:id="n2vg4mm" color="#000000" fontfam="Palatino" fontstyle="italic" fontweight="bold">p</rend>
+                        </dynam>
+                        <fermata xml:id="a1nb90v0" staff="2" startid="#z1mjnr5b" shape="curved" />
+                     </measure>
+                  </section>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
